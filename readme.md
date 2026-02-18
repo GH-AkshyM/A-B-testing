@@ -285,3 +285,10 @@ It prioritizes **thinking like an experimentation owner**, not chasing artificia
 
 **Author’s Note:**  
 This project intentionally avoids unrealistic public A/B datasets and instead focuses on demonstrating how real product experiments are designed, evaluated, and communicated in practice.
+
+## Check out some of my other works: 
+- 🐍 **[GA4 E-commerce EDA project (BigQuery → Python)](https://github.com/GH-AkshyM/BigQuery-Python-EDA)** –  A deep EDA into GA4 dataset using exclusively Python and BigQuery.
+- 📦 **[Revenue Health Dashboard](https://github.com/GH-AkshyM/Revenue-Health-Dashboard/tree/main)** – Executive Revenue Dashboard for Higher-Ups, Simplyfy monthly reports.  
+- 🧠 **[HR Attrition Analytics with Dataflow Gen2](https://github.com/GH-AkshyM/Hr-Attrition-Analytics-Dashboard)** – A Clean Minimalistic look into Attrition Analytics with Insights Hard-coded.  
+- 📈 **[Sentiment Analysis Using BERT](https://github.com/GH-AkshyM/Sentiment-Analysis-using-BERT)** – Using SQL and Python pre-trained models for analysing customer reviews.
+- 🔄 **[E-commerce Cohort Analytics Dashboard with Lakehouse on MS Fabric](https://github.com/GH-AkshyM/Cohort-Analytics-Dashboard-with-Lakehouse-on-MS-Fabric/tree/main)** – Cohort-based retention and revenue analytics using DirectQuery.
